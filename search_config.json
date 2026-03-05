@@ -1,0 +1,17 @@
+{
+  "search_api": {
+    "email": "lihaiyang@djqf.co",
+    "password": "daojia159357.",
+    "api_key": "BSA5YRtcm1z0AVrqxX4znV-e73YlsLb"
+  },
+  "tavily_api": {
+    "email": "lihaiyang@djqf.co",
+    "password": "Daojia159357.",
+    "api_key": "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"
+  },
+  "cmdop": {
+    "name": "openclaw mac",
+    "workspace": "smilingk43's Workspace",
+    "api_key": "cmdop_ghTY68Hw2Cn4SJPECV7dPAit-h5WajU6dqLveB04oU4"
+  }
+}
